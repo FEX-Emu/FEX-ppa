@@ -1,3 +1,136 @@
+fex-emu-@ARCH_SUFFIX@ (2612-1~@DISTRO_SERIES_LETTER@) @DISTRO_SERIES@; urgency=medium
+
+  FEX Release FEX-2612
+
+  - ARM64EC
+    - Remove no longer needed CONTEXT_ARM64_FEX_YMMSTATE flag (1800dda)
+
+  - Allocator
+    - Stop consuming 8MB from 32-bit VA space (2418bc1)
+
+  - CI
+    - Update Actions deps (388fd9c)
+
+  - CMake
+    - Remove DEPENDS from install(CODE) (63b8e0b)
+    - Skip CPU/Arch tuning if already set (a830e3a)
+
+  - CPUID
+    - Expose ARM identification registers (324f17b)
+    - Fixes for CPU count (5c0cfdb)
+    - Claim support for FRED (7fdac22)
+
+  - Config
+    - Hide details of EnumParser in the cpp (0fe0648)
+
+  - Crypto
+    - SHA1 Peephole (cfc74fe)
+
+  - DiskCache
+    - Moves SVE/AVX from HostFeatureHash to ProcessHash (e67bbd3)
+
+  - Dispatcher
+    - honour TF on the L1 fast path after SYSCALL and CPUID (90c9595)
+
+  - FEX
+    - Implement support for CPUID faulting (c985199)
+
+  - FEXCore
+    - Ensure BSF/BSR works with repne prefix (ab135df)
+
+  - FEXGetConfig
+    - Use new LSE2Size field to see unaligned granulrity (031d6d1)
+
+  - FEXInterpreter
+    - select is banned (e3b30dd)
+
+  - FEXMingwTests
+    - Adds AVX fault test (53e1484)
+    - Adds a synchronous fault test (9143cca)
+
+  - FEXRootFSFetcher
+    - Fixes Config setting (16c1000)
+
+  - HostFeatures
+    - Move AVX feature flag (f011e6e)
+
+  - Hostrunner
+    - reenable host runner FEX Linux tests  (b4ebbb5)
+
+  - InstcountCI
+    - Fixes AVX-IFMA operations (7725204)
+    - Adds integer to float x87 operations (cbdc26b)
+
+  - JIT
+    - Ensure IR ops that jump out of the JIT reset the stack (2a62720)
+
+  - Misc
+    - Use software fallback on Oryon only for RDSEED (fee25a8)
+    - Support int 0x81 for WOW64 (5f286f9)
+
+  - Profiler
+    - Use cycle counter register directly (8e95a99)
+
+  - SVE
+    - Make use of FDIVR in VFDiv (d663eb8)
+
+  - SVEOps
+    - Handle 128-bit TRN (1febe71)
+    - Loosen restrictions on ZIP1/ZIP2/UZP1/UZP2 sizes (42b6753)
+
+  - Steam
+    - Adds AppConfig support (f184e6b)
+
+  - Vector
+    - Amend MMX PUNPCKL memory op handling (a92baf0)
+
+  - WINE
+    - Fixes race on TerminateProcess (ea43314)
+
+  - WOW64
+    - Enable AVX support (490bb02)
+
+  - Wow64
+    - Implement fault-free synchronous signals  (727948a)
+    - Fixes incorrect zext on syscalls (90d394e)
+
+  - Misc
+    - (efe2bb7)
+    - AVX-IFMA support (f243eee)
+    - AVX-VNNI-INT(8/16) support (fa9dac9)
+    - Optimize SHUFPS with matching sources to use PSHUFD (2498816)
+    - Seccomp fix for TSYNC mode when threads were not call prctl (3ee2539)
+    - Remove backend aware fault based synchronous faults (0e911b1)
+    - Fix some seccomp issues over code (95d69be)
+    - Small improvements of partial decode test (bce85d9)
+    - Add Nix flake + NixOS module (b4ab982)
+    - Ensure serialize isn't covering too much of the instruction space  (8646d5b)
+    - Minor fixes (ae495b9)
+
+  - github
+    - Set up new ARMv9.0 runner (159683c)
+    - Add config.yml/general issue template (8e98059)
+    - clear up formatting issues (fcb4dc4)
+    - Convert templates to yaml (788e827)
+
+  - unittests
+
+    - 32BitASM
+      - Fixes test with new nasm (9ce01bd)
+
+    - ASM
+      - Adds new shufps test for single-source (ea69299)
+
+    - FEXLinuxTests
+      - Work around signal limitation (112a061)
+
+  - wow64
+
+    - arm64ec
+      - Stop tracking reserve only allocations (be66e03)
+
+ -- Ryan Houdek <houdek.ryan@fex-emu.com>  Fri, 04 Dec 2026 22:28:18 +0000
+
 fex-emu-@ARCH_SUFFIX@ (2611.1~3-2~@DISTRO_SERIES_LETTER@) @DISTRO_SERIES@; urgency=medium
 
   FEX Release FEX-2611.1-2
