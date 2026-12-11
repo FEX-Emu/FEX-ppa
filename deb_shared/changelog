@@ -1,3 +1,13 @@
+fex-emu-@ARCH_SUFFIX@ (2612.1-1~@DISTRO_SERIES_LETTER@) @DISTRO_SERIES@; urgency=medium
+
+  FEX Release FEX-2612.1
+
+  - Linux: Fixes a hang on fork when DiskCache is enabled
+  - Steam/Linux: Avoid XDG directory to fix games running off long-path microsd cards.
+  - WINE: Fixes CPU core reporting off by one error
+
+ -- Ryan Houdek <houdek.ryan@fex-emu.com>  Fri, 11 Dec 2026 01:08:32 +0000
+
 fex-emu-@ARCH_SUFFIX@ (2612-1~@DISTRO_SERIES_LETTER@) @DISTRO_SERIES@; urgency=medium
 
   FEX Release FEX-2612
